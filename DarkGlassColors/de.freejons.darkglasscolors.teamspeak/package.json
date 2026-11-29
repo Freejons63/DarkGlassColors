@@ -21,15 +21,15 @@
   "content": {
       "themes": [
           {
-              "name": "DarkGlassColors Blue",
-              "source": "DarkGlassColors-Blue.css",
-              "image": "DarkGlassColors-Blue.png",
+              "name": "DarkGlassColors SeaGreen",
+              "source": "DarkGlassColors-Seagreen.css",
+              "image": "DarkGlassColors-SeaGreen.png",
               "apiVersion": 1
           },
           {
               "name": "DarkGlassColors Green",
               "source": "DarkGlassColors-Green.css",
-              "image": "DarkGlassColors-Green.png",
+              "image": "DarkGlassColors-Green.jpg",
               "apiVersion": 1
           },
           {
