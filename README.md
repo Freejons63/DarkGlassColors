@@ -17,4 +17,3 @@ Verschiedene Farb-Themes für TeamSpeak 6.
 
 - **Windows:** `%AppData%\TeamSpeak\Extensions\`
 - **Linux:** `~/.config/TeamSpeak/Extensions/`
-
