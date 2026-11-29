@@ -2,18 +2,18 @@
 
 # DarkGlassColors TS6 Theme
 
-![Vorschau](preview.png)
+![Preview](preview.png)
 
-Verschiedene Farb-Themes für TeamSpeak 6.
+Various colour themes for TeamSpeak 6.
 
 ## Installation
 </div>
 
-1. Lade das Theme unter **Releases** (oder als ZIP) herunter.
-2. Entpacke den Ordner in dein TeamSpeak-Erweiterungsverzeichnis:
-3. Aktiviere das Theme in TeamSpeak 6 unter **Einstellungen > Erscheinungsbild**.
+1. Download the theme from **Releases** (or as a ZIP).
+2. Extract the folder into your TeamSpeak extensions directory:
+3. Activate the theme in TeamSpeak 6 under **Settings > Appearance**.
 
-**Beispiel:**
+**Example:**
 
 - **Windows:** `%AppData%\TeamSpeak\Extensions\`
 - **Linux:** `~/.config/TeamSpeak/Extensions/`
