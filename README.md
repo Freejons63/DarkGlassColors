@@ -1,3 +1,5 @@
+<div align="center">
+
 # DarkGlassColors TS6 Theme
 
 ![Vorschau](preview.png)
@@ -14,3 +16,4 @@ Verschiedene Farb-Themes für TeamSpeak 6.
 
 - **Windows:** `%AppData%\TeamSpeak\Extensions\`
 - **Linux:** `~/.config/TeamSpeak/Extensions/`
+</div>
