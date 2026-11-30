@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/Freejons63/DarkGlassColors/blob/c1e4574cbbd41f920e6d71d89c5f8a9268693e0c/main/Pictures/preview.png" width="100%" height="100%">
+<img src="https://github.com/Freejons63/DarkGlassColors/blob/main/Pictures/preview.png" width="100%" height="100%">
 
 # DarkGlassColors TS6 Theme
 Various colour themes for TeamSpeak 6.
