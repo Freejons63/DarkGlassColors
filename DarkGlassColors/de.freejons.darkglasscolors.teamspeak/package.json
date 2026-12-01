@@ -23,7 +23,7 @@
           {
               "name": "DarkGlassColors SeaGreen",
               "source": "DarkGlassColors-Seagreen.css",
-              "image": "DarkGlassColors-SeaGreen.png",
+              "image": "DarkGlassColors-Seagreen.png",
               "apiVersion": 1
           },
           {
@@ -36,6 +36,48 @@
               "name": "DarkGlassColors Red",
               "source": "DarkGlassColors-Red.css",
               "image": "DarkGlassColors-Red.png",
+              "apiVersion": 1
+          },
+          {
+              "name": "DarkGlassColors Gray",
+              "source": "DarkGlassColors-Gray.css",
+              "image": "DarkGlassColors-Gray.png",
+              "apiVersion": 1
+          },
+          {
+              "name": "DarkGlassColors DarkGreen",
+              "source": "DarkGlassColors-DarkGreen.css",
+              "image": "DarkGlassColors-DarkGreen.png",
+              "apiVersion": 1
+          },
+          {
+              "name": "DarkGlassColors DarkOrange",
+              "source": "DarkGlassColors-DarkOrange.css",
+              "image": "DarkGlassColors-DarkOrange.png",
+              "apiVersion": 1
+          },
+          {
+              "name": "DarkGlassColors DarkPurple",
+              "source": "DarkGlassColors-DarkPurple.css",
+              "image": "DarkGlassColors-DarkPurple.png",
+              "apiVersion": 1
+          },
+          {
+              "name": "DarkGlassColors DarkPink",
+              "source": "DarkGlassColors-DarkPink.css",
+              "image": "DarkGlassColors-DarkPink.png",
+              "apiVersion": 1
+          },
+          {
+              "name": "DarkGlassColors DarkCyan",
+              "source": "DarkGlassColors-DarkCyan.css",
+              "image": "DarkGlassColors-DarkCyan.png",
+              "apiVersion": 1
+          },
+          {
+              "name": "DarkGlassColors DarkBlue",
+              "source": "DarkGlassColors-DarkBlue.css",
+              "image": "DarkGlassColors-DarkBlue.png",
               "apiVersion": 1
           }
       ]

@@ -1,0 +1,497 @@
+:root,
+::after,
+::before {
+  /* Haupt-Hintergründe */
+  --custom-value-sl-dark1: #0d0e0d;
+  --custom-value-sl-dark2: #151615;
+  --custom-value-sl-dark3: #1d1d1d;
+  --custom-value-sl-dark4: #1a1a1a;
+  --custom-value-sl-dark5: #232323;
+  --custom-value-sl-dark6: #2c2d2c;
+  --custom-value-sl-dark7: #3a3b3a;
+  --custom-value-sl-dark8: rgba(79, 84, 81, 0.18);
+  --custom-value-sl-dark9: #343534;
+  --custom-value-sl-dark10: #3c3f3d;
+  --custom-value-sl-dark11: #262827;
+  --custom-value-sl-dark12: rgba(70, 75, 72, 0.74);
+  --custom-value-sl-dark14: rgba(104, 111, 106, 0.18);
+  --custom-value-sl-dark15: #464c48;
+  --custom-value-sl-dark16: #464a47;
+  --custom-value-sl-dark17: #6d7570;
+  --custom-value-sl-dark18: #151515;
+  --custom-value-sl-dark19: #0d0e0d;
+  --custom-value-sl-dark20: #2c2f2d;
+  --custom-value-sl-dark21: #222523;
+  --custom-value-sl-dark22: #292a29;
+  --custom-value-sl-dark23: #151615;
+
+  /* Akzentfarben */
+  --custom-color-accent-sl-light: #969e98;
+  --custom-color-accent-sl-light2: #77817b;
+  --custom-color-accent-sl-light3: #4e5450;
+  --custom-color-accent-sl-light4: #b0b8b2;
+  --custom-color-accent-sl-light5: #373c39;
+  --custom-color-accent-sl-light6: #d7dad8;
+  --custom-color-accent-sl-dark: #4d5450;
+  --custom-color-accent-sl-dark2: #818983;
+  --custom-color-accent-sl-dark3: #212422;
+  --custom-color-accent-sl-dark4: #9fa5a1;
+  --custom-color-accent-sl-light-t: rgba(150, 158, 152, 0.48);
+  --custom-color-accent-sl-light-t2: rgba(119, 129, 123, 0.36);
+  --custom-color-accent-sl-dark-t: rgba(77, 84, 80, 0.48);
+  --custom-color-accent-sl-dark-t2: rgba(77, 84, 80, 0.3);
+  --custom-color-accent-sl-dark-t3: rgba(41, 42, 41, 0.55);
+  --custom-color-accent-sl-dark-t4: rgba(41, 44, 42, 0.55);
+  --custom-color-sl-slider1: #77817b;
+  --custom-color-sl-slider2: #b0b8b2;
+  --custom-color-sl-slider3: #4d5450;
+  --custom-color-sl-slider4: #969e98;
+  --default-tsv-tint: #77817b;
+  --default-tsv-tint2: #77817b;
+
+  /* Textfarben */
+  --custom-color-secondary-text: #a5a6a5;
+  --custom-color-secondary-text2: #b0b0b0;
+
+  /* Rahmen und Trennlinien */
+  --custom-value-sl-dark13: #808581;
+
+  /* Statusfarben bleiben vorerst bei TeamSpeak-Standardwerten. */
+
+  /* Sonstige Theme-Werte */
+  --custom-value-scrollbar-width: 8px;
+  --custom-value-scrollbar-width2: 10px;
+}
+
+:root,
+::after,
+::before {
+  /* Haupt-Hintergründe */
+  --tsv-chat-remote-bg: var(--custom-value-sl-dark4) !important;
+  --tsv-chat-self-bg: var(--custom-value-sl-dark14) !important;
+  --tsv-chat-deleted-bg: var(--custom-value-sl-dark4) !important;
+  --tsv-bg: var(--custom-value-sl-dark23) !important;
+  --tsv-shaded-bg: var(--custom-value-sl-dark23) !important;
+  --tsv-contrast-bg: var(--custom-value-sl-dark1) !important;
+  --tsv-contrast-strong-bg: var(--custom-value-sl-dark1) !important;
+  --ts-context-menu-background: var(--custom-value-sl-dark2) !important;
+  --ts-chat-system-message-bg: var(--tsv-contrast-bg) !important;
+  --tsv-header-bg: var(--custom-value-sl-dark4) !important;
+  --tsv-scrollbar-bg: var(--custom-value-sl-dark1) !important;
+  --strong-bg: var(--custom-value-sl-dark1) !important;
+  --ts-new-header-bg: var(--custom-value-sl-dark23) !important;
+  --tsv-chat-widget-bg: var(--custom-value-sl-dark5) !important;
+  --tsv-deviant-bg: linear-gradient(55deg, var(--custom-value-sl-dark7), var(--custom-value-sl-dark12)) !important;
+  --tsv-servertree-bg-gradient: linear-gradient(25deg, var(--custom-value-sl-dark5) 0%, var(--custom-value-sl-dark6) 60%) !important;
+  --tsv-view-header-bg: linear-gradient(45deg, var(--custom-value-sl-dark11), var(--custom-value-sl-dark1)) !important;
+  --tsv-view-header-gradient-start: var(--custom-value-sl-dark11) !important;
+  --tsv-server-header-gradient-start: linear-gradient(45deg, var(--custom-value-sl-dark3) 0%, var(--custom-value-sl-dark5) 100%) !important;
+  --tsv-server-header-gradient-end: var(--custom-value-sl-dark11) !important;
+  --tsv-side-bar-bg-gradient-bottom: var(--custom-value-sl-dark23) !important;
+  --ts-tree-badges-bg: var(--custom-value-sl-dark21) !important;
+  --tsv-preview-bg: linear-gradient(55deg, var(--custom-value-sl-dark7), var(--custom-value-sl-dark12)) !important;
+  --tsv-highlight-header-bg: linear-gradient(to right, var(--custom-color-accent-sl-dark-t), var(--custom-value-sl-dark5)) !important;
+  --tsv-context-menu-item-selection: var(--custom-value-sl-dark7) !important;
+  --card-background: var(--custom-value-sl-dark5) !important;
+  --card-hover-background: var(--custom-value-sl-dark7) !important;
+
+  /* Akzentfarben */
+  --tsv-tint: var(--custom-color-accent-sl-light2) !important;
+  --tsv-tint2: var(--custom-color-accent-sl-light2) !important;
+  --tsv-control-handle-active-bg: var(--custom-color-accent-sl-light2) !important;
+  --tsv-button-bg: rgba(68, 73, 70, 0.58) !important;
+  --tsv-button-hover-bg: rgba(78, 84, 80, 0.72) !important;
+  --ts-menu-action-color: var(--custom-color-accent-sl-dark2) !important;
+  --tsv-highlight-color: var(--custom-color-accent-sl-light4) !important;
+  --ts-drag-border: var(--custom-color-accent-sl-light2) !important;
+  --ts-select-arrow-color: var(--custom-color-accent-sl-light3) !important;
+  --tsv-button-filled-bg: linear-gradient(135deg, rgba(110, 117, 112, 0.78), rgba(44, 47, 45, 0.82)) !important;
+  --tsv-button-filled-disabled-bg: linear-gradient(135deg, var(--custom-color-accent-sl-dark-t), var(--custom-value-sl-dark7)) !important;
+  --highlight-outline-color: var(--custom-color-accent-sl-dark-t) !important;
+
+  /* Textfarben */
+  --tsv-chat-deleted-font-color: #da3250 !important;
+  --tsv-chat-link-color: var(--custom-color-accent-sl-light) !important;
+  --tsv-chat-remote-font-color: var(--tsv-font-color) !important;
+  --tsv-chat-self-font-color: var(--tsv-font-color) !important;
+  --ts-chat-system-highsl-light-text-color: var(--custom-color-accent-sl-light3) !important;
+  --tsv-font-color: #d8d9d8 !important;
+  --tsv-font-subtitle-color: #b9bab9 !important;
+  --ts-third-font-color: #b8bdb9 !important;
+  --ts-chat-system-message-color: #dfdfdf0c !important;
+
+  /* Rahmen und Trennlinien */
+  --tsv-separation-border: none !important;
+  --tsv-context-menu-border: var(--custom-value-sl-dark13) !important;
+  --presence-separator-presence: var(--custom-value-sl-dark13) !important;
+  --horizontal-separator-color: var(--custom-value-sl-dark13) !important;
+  --card-outline: var(--custom-value-sl-dark13) !important;
+  --tsv-unrelated-activity-header-bg: none !important;
+
+  /* Statusfarben bleiben vorerst bei TeamSpeak-Standardwerten. */
+
+  /* Sonstige Theme-Werte */
+  --tsv-sl-slider-track-bg: var(--custom-value-sl-dark2) !important;
+  --tsv-client-silent--gradient-start: var(--tsv-bg) !important;
+  --tsv-client-silent--gradient-stop: var(--tsv-contrast-bg) !important;
+  --tsv-client-talking--gradient-start: var(--custom-color-accent-sl-light) !important;
+  --tsv-client-talking--gradient-stop: var(--custom-color-accent-sl-dark) !important;
+  --tsv-scrollbar-chunks--bg-1: var(--custom-color-accent-sl-light) !important;
+  --tsv-scrollbar-chunks--bg-2: var(--custom-color-accent-sl-dark-t) !important;
+}
+
+/* BODY */
+.tsv-body-background {
+  background: linear-gradient(135deg, var(--custom-value-sl-dark23), var(--custom-value-sl-dark1)) !important;
+  border: 1px solid var(--custom-color-accent-sl-dark-t4) !important;
+}
+
+/* CHANGE OPACITY OF CHANNELS */
+.ts-server-tree-item-background-no-image {
+  background: linear-gradient(90deg, var(--tsv-shaded-bg) 50% 0, var(--tsv-contrast-bg) var(--tsv-padding-h) 5%, var(--tsv-shaded-bg) 0%, transparent) !important;
+  opacity: 40% !important;
+}
+
+/* COMMUNITY BUTTON */
+div.ts-join-community {
+  visibility: hidden;
+  position: fixed;
+}
+/* CHANGE (team)speak COLOR */
+.ts-title-logo {
+  --tsv-icon-tint: var(--custom-value-sl-dark17) !important;
+}.ts-title-logo :hover {
+  --tsv-icon-tint: var(--custom-color-accent-sl-light4) !important;
+}
+
+/* SERVER CHAT MOVE */
+.tsv-activity-group-list > li li:not(:first-child) {
+  padding-left: calc(var(--tsv-padding-h) + 10px) !important;
+}
+
+/* ATTACHMENTS HIGHT */
+.ts-chat-message-attachment-myts-file.isImage {
+  height: unset !important;
+}
+
+.ts-chat-message-attachment .ts-chat-message-attachment-inner .ts-chat-message-attachment-image {
+  height: unset !important;
+}
+
+/* TAB BAR */
+.tsv-bar.tsv-tabs {
+  gap: 6px !important;
+}
+
+.tsv-bar.tsv-tabs::before {
+  content: none !important;
+  --tsv-contrast-bg: var(--custom-value-sl-dark1) !important;
+}
+
+.tsv-tab-item::before {
+  content: none !important;
+}
+
+.tsv-tab-item {
+  background: rgba(41, 44, 42, 0.48) !important;
+  border: 1px solid var(--custom-color-accent-sl-light3) !important;
+  border-radius: 6px !important;
+  backdrop-filter: blur(8px) saturate(135%);
+  -webkit-backdrop-filter: blur(8px) saturate(135%);
+}
+.tsv-tab-item:hover {
+  background: rgba(83, 89, 85, 0.62) !important;
+  border: 1px solid var(--custom-color-accent-sl-light4) !important;
+  border-radius: 6px !important;
+}
+
+.tsv-tab-item-active {
+  width: 100% !important;
+}
+
+/* SELF */
+.tsv-activity-secondary .ts-card.nested,.tsv-activity-secondary .ts-simple-card.nested,.tsv-sidebar .ts-card.nested,.tsv-sidebar .ts-simple-card.nested {
+  background-color: rgba(41, 44, 42, 0.42);
+  border: 1px solid rgba(176, 184, 178, 0.2);
+  backdrop-filter: blur(8px) saturate(135%);
+  -webkit-backdrop-filter: blur(8px) saturate(135%);
+}
+
+/* SERVER TREE HORIZONTAL LINE */
+.tsv-footer::before {
+  border-top-color: var(--custom-value-sl-dark13) !important;
+}
+
+/* SPACER GRADIENT */
+
+.ts-server-tree-item-leaf.spacer .ts-server-tree-item-background-no-image,
+.ts-server-tree-item-leaf.spacer .tsv-item-highsl-light {
+  background: linear-gradient(-115deg, var(--custom-color-accent-sl-dark-t3), var(--custom-color-accent-sl-dark-t4)) !important;
+}
+
+/* BACKGROUND COLOR */
+
+.tsv-sidebar .tsv-body-background {
+  background-image: linear-gradient(135deg, rgba(41, 44, 42, 0.45), rgba(13, 14, 13, 0.92)) !important;
+  background-repeat: no-repeat !important;
+}
+
+/* Settings glass surface */
+.tsv-settings-categories {
+  background: linear-gradient(135deg, rgba(61, 65, 62, 0.55), rgba(13, 14, 13, 0.82)) !important;
+  border: 1px solid var(--custom-color-accent-sl-dark-t4) !important;
+  border-radius: 10px !important;
+  backdrop-filter: blur(10px) saturate(135%);
+  -webkit-backdrop-filter: blur(10px) saturate(135%);
+}
+
+/* ANIMATION HERO BUTTON */
+
+.tsv-button-hero  {
+  background: linear-gradient(-45deg, rgba(70, 76, 72, 0.68), rgba(104, 111, 106, 0.22)) !important;
+  border: 1px solid rgba(176, 184, 178, 0.48) !important;
+  border-radius: 8px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 4px 14px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(8px) saturate(140%);
+  -webkit-backdrop-filter: blur(8px) saturate(140%);
+}
+
+.tsv-button-hero:hover  {
+  border-color: var(--custom-color-accent-sl-light4) !important;
+}
+
+.tsv-button-hero:not(.disabled) {
+  animation: pulse 2s infinite !important;
+}
+
+@keyframes pulse {
+  0% {
+      -webkit-box-shadow: 0 0 0 0 var(--custom-color-accent-sl-light2);
+  }
+  70% {
+      -webkit-box-shadow: 0 0 0 10px rgb(123 135 129 / 0%);
+  }
+  100% {
+      -webkit-box-shadow: 0 0 0 0 rgb(123 135 129 / 0%);
+  }
+}
+
+/* Server channel root glass surface */
+
+.ts-server-tree-item-root {
+  background: linear-gradient(135deg, rgba(61, 65, 62, 0.5), rgba(13, 14, 13, 0.88)) !important;
+  border: 1px solid var(--custom-color-accent-sl-dark-t4) !important;
+  backdrop-filter: blur(8px) saturate(135%);
+  -webkit-backdrop-filter: blur(8px) saturate(135%);
+}
+
+/* DISCOVERY HEADER */
+
+.ts-discovery-header.ts-default-background {
+  background: linear-gradient(45deg, var(--tsv-server-header-gradient-start) 0%, var(--tsv-server-header-gradient-end) 100%) !important;
+}
+
+/* DASHBOARD */
+
+.tsv-dashboard-servers__content,
+.tsv-dashboard-chats,
+.tsv-dashboard-news,
+.ts-discovery-wrapper {
+  background: linear-gradient(45deg, var(--tsv-server-header-gradient-end) 0%, var(--strong-bg) 100%) !important;
+}
+
+/* SERVER TREE OUTLINE */
+.ts-server-header .tsv-view-banner.tsv-active .tsv-view-background::after,
+.ts-account-settings-view .tsv-view-banner.tsv-active .tsv-view-background::after {
+  border: 1px solid var(--custom-value-sl-dark17) !important;
+  border-radius: 10px !important;
+}
+
+/* LINK COLOR */
+
+.ts-chat-room-event-detailed .ts-chat-room-event-bubble a {
+  color: var(--custom-color-accent-sl-light) !important;
+}
+
+/* ATTACHMENT BORDER */
+
+
+.ts-rendered-message:not(.ts-currently-referencing, .ts-chat-room-event-selected)
+  .ts-chat-message-attachment
+  .ts-chat-message-attachment-inner {
+  border-color: var(--tsv-contrast-bg) !important;
+}
+
+/* BOLD STRENGTH */
+
+strong {
+  font-weight: 700 !important;
+}
+
+/* REPLY & EDIT & MENTION */
+
+.ts-chat-room-event-bubble.self-mention {
+  --tsv-chat-link-color: #e4e4e4 !important;
+}
+
+.ts-currently-referencing .ts-chat-room-event-bubble {
+  background: var(--custom-color-accent-sl-light) !important;
+  --tsv-chat-link-color: #e4e4e4 !important;
+}
+
+.ts-currently-referencing .ts-chat-room-event-bubble::before {
+  border-right: 6px solid var(--custom-color-accent-sl-light) !important;
+}
+
+.ts-rendered-message .ts-reply .ts-reply-icon {
+  --tsv-icon-base: var(--tsv-font-subtitle-color) !important;
+}
+
+.ts-currently-referencing .ts-chat-message-attachment-footer.ts-noselect > a {
+  color: #e4e4e4 !important;
+}
+
+.ts-currently-referencing .ts-chat-message-attachment .ts-chat-message-attachment-inner .ts-chat-message-attachment-generic-file {
+  background: var(--custom-color-accent-sl-dark) !important;
+}
+
+.ts-chat-room-event-selected
+  div.ts-chat-message-attachment-header
+  > div.ts-chat-message-attachment-link.ts-chat-message-attachment-header-title
+  > a {
+  color: #e4e4e4 !important;
+}
+
+/* TOGGLE */
+
+.ts-toggle-inner.checked:after {
+  background: var(--custom-color-accent-sl-light2) !important;
+}
+
+.ts-toggle.checked {
+  border: 1px solid var(--custom-color-accent-sl-light2) !important;
+}
+
+/* INFO NOTE */
+
+.tsv-server-info-footer {
+  color: var(--tsv-font-subtitle-color) !important;
+}
+
+/* DRAG N DROP */
+
+.ts-dnd-drag-into:after {
+  background-color: var(--custom-color-accent-sl-dark-t) !important;
+  border: 1px solid var(--custom-color-accent-sl-light) !important;
+}
+
+/* MULTISELECT */
+
+.ts-chat-room-event-compact.ts-chat-room-event-selected .ts-chat-message-compact-container .actual:before {
+  box-shadow: 0 0 0 1px var(--custom-color-accent-sl-dark) !important;
+  background: var(--custom-color-accent-sl-dark) !important;
+}
+
+.ts-chat-room-event-selected .ts-chat-message-attachment-container .ts-chat-message-attachment-inner {
+  --room-event-highlight-border: var(--custom-color-accent-sl-light) !important;
+  --room-event-highlight-border2: var(--custom-color-accent-sl-dark) !important;
+  --room-event-highlight-bg: var(--custom-color-accent-sl-dark) !important;
+  --tsv-shaded-bg-selection: var(--custom-color-accent-sl-dark) !important;
+  background: var(--custom-color-accent-sl-dark) !important;
+  border-color: var(--custom-color-accent-sl-light) !important;
+}
+
+.ts-chat-room-event-selected:before {
+  box-shadow: 0 0 0 1px var(--custom-color-accent-sl-dark) !important;
+  background: var(--custom-color-accent-sl-dark) !important;
+}
+
+.ts-chat-room-event-selected .ts-chat-message-system-body:before {
+  background: var(--custom-color-accent-sl-dark) !important;
+  box-shadow: 0 0 0 1px var(--custom-color-accent-sl-dark) !important;
+}
+
+.ts-chat-room-event-selected .ts-chat-message-attachment-footer.ts-noselect > a {
+  color: #e4e4e4 !important;
+}
+
+.ts-chat-room-event-selected .ts-chat-message-attachment .ts-chat-message-attachment-inner .ts-chat-message-attachment-generic-file {
+  background: var(--custom-color-accent-sl-dark) !important;
+  box-shadow: 0 0 0 1px var(--custom-color-accent-sl-dark) !important;
+}
+
+/* SERVER EVENTS */
+
+.ts-server-events-list li.ts-event-cyan,
+.ts-server-logs-list li.ts-event-cyan {
+  border-left-color: var(--default-tsv-tint) !important;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar-track {
+  background: inherit;
+}
+
+::-webkit-scrollbar {
+  width: var(--custom-value-scrollbar-width) !important;
+  height: 0px !important;
+}
+
+::-webkit-scrollbar-thumb,
+.ts-chunk-scroll-track__thumb {
+  background: linear-gradient(180deg, var(--custom-color-accent-sl-light2), var(--custom-color-accent-sl-dark)) !important;
+  border-radius: 8px !important;
+}
+
+::-webkit-scrollbar-thumb:hover,
+.ts-chunk-scroll-track__thumb:hover {
+  background: linear-gradient(180deg, var(--custom-color-accent-sl-light4), var(--custom-color-accent-sl-light2)) !important;
+  border: 1px solid var(--custom-color-accent-sl-light4) !important;
+}
+
+/* sl-slider */
+
+.ts-slider-segment-value.ts-slider-segment-value-on {
+  background: linear-gradient(90deg, var(--custom-color-sl-slider1), var(--custom-color-sl-slider1)) border-box !important;
+}
+
+.ts-slider-segment-value.ts-slider-segment-value-off {
+  background: linear-gradient(90deg, var(--custom-color-sl-slider2), var(--custom-color-sl-slider2)) border-box !important;
+}
+
+/* CHAT INPUT */
+
+.ts-chat-input-container.focus,
+.ts-chat-input-container:hover {
+  border: 1px solid var(--custom-color-accent-sl-dark2) !important;
+  background-color: var(--custom-value-sl-dark7) !important;
+}
+
+.ts-chat-input-container {
+  border: 1px solid var(--tsv-shaded-bg) !important;
+  background-color: var(--custom-value-sl-dark7) !important;
+}
+
+/* BUBBLES */
+
+.ts-chat-room-event-detailed:not(.ts-currently-referencing, .apparently-people-like-huge-faces) .ts-chat-room-event-bubble {
+  background: var(--tsv-chat-self-bg) !important;
+}
+
+.ts-chat-room-event-detailed:not(.ts-currently-referencing, .apparently-people-like-huge-faces) .ts-chat-room-event-bubble::before {
+  border-right: 6px solid var(--tsv-chat-self-bg) !important;
+}
+
+.ts-chat-room-event-detailed .ts-chat-room-event-bubble.self-mention {
+  background: var(--custom-color-accent-sl-light) !important;
+  color: black !important;
+}
+
+.ts-chat-room-event-detailed .ts-chat-room-event-bubble.self-mention::before {
+  border-right: 6px solid var(--custom-color-accent-sl-light) !important;
+}
+
+.ts-parsed-text-content .spoiler:not([visible]) {
+  background-color: #acadb1 !important;
+}
