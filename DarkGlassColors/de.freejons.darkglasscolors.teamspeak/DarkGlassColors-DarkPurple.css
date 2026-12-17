@@ -1,72 +1,119 @@
+/* =====================================================================
+   YOUR COLORS / DEINE FARBEN
+   ---------------------------------------------------------------------
+   EN: Customize each color group with three HSL values:
+     hue        = color tone from 0 to 360 (0 red, 30 orange, 60 yellow,
+                  120 green, 180 cyan, 215 blue, 270 purple, 300 magenta, 330 pink)
+     saturation = 0% to 100% (0% = gray, 100% = vivid)
+     lightness  = 0% to 100% (lightness of the group's base color)
+   Related shades are calculated from these values. The listed defaults
+   restore the original colors. Save the CSS file and reload the theme if needed.
+
+   DE: Passe jeden Farbbereich mit drei HSL-Werten an:
+     hue        = Farbton von 0 bis 360 (0 Rot, 30 Orange, 60 Gelb,
+                  120 Grün, 180 Cyan, 215 Blau, 270 Lila, 300 Magenta, 330 Pink)
+     saturation = Sättigung von 0 % bis 100 % (0 % = Grau, 100 % = kräftig)
+     lightness  = Helligkeit von 0 % bis 100 % (Helligkeit der Grundfarbe)
+   Die Farbabstufungen werden aus diesen Werten berechnet. Mit den angegebenen
+   Standardwerten stellst du die ursprünglichen Farben wieder her.
+   Speichere die CSS-Datei und lade das Theme bei Bedarf neu.
+   =====================================================================*/
 :root,
 ::after,
 ::before {
-  /* Haupt-Hintergründe */
-  --custom-value-sl-dark1: #0d0a0e;
-  --custom-value-sl-dark2: #141017;
-  --custom-value-sl-dark3: #1a151f;
-  --custom-value-sl-dark4: #19131c;
-  --custom-value-sl-dark5: #201a25;
-  --custom-value-sl-dark6: #28212f;
-  --custom-value-sl-dark7: #362d3c;
-  --custom-value-sl-dark8: rgba(78, 38, 109, 0.18);
-  --custom-value-sl-dark9: #31223d;
-  --custom-value-sl-dark10: #3d1d52;
-  --custom-value-sl-dark11: #281234;
-  --custom-value-sl-dark12: rgba(66, 32, 98, 0.74);
-  --custom-value-sl-dark14: rgba(98, 46, 147, 0.18);
-  --custom-value-sl-dark15: #461a69;
-  --custom-value-sl-dark16: #46245e;
-  --custom-value-sl-dark17: #6b3497;
-  --custom-value-sl-dark18: #120f17;
-  --custom-value-sl-dark19: #0c0910;
-  --custom-value-sl-dark20: #2c173b;
-  --custom-value-sl-dark21: #22122e;
-  --custom-value-sl-dark22: #271a31;
-  --custom-value-sl-dark23: #140f18;
+/* Background (surfaces, glass, chat, buttons) / Hintergrund (Flächen, Glas, Chat, Buttons) – Default / Standard: #140f18 */
+  --dgc-bg-hue: 273.33333; /* Default / Standard: 273.33333 */
+  --dgc-bg-saturation: 23.07692%; /* Default / Standard: 23.07692% */
+  --dgc-bg-lightness: 7.64706%; /* Default / Standard: 7.64706% */
 
-  /* Akzentfarben */
-  --custom-color-accent-sl-light: #8943d2;
-  --custom-color-accent-sl-light2: #792fb0;
-  --custom-color-accent-sl-light3: #4f1f73;
-  --custom-color-accent-sl-light4: #b57bed;
-  --custom-color-accent-sl-light5: #3a1552;
-  --custom-color-accent-sl-light6: #d7bdf4;
-  --custom-color-accent-sl-dark: #501978;
-  --custom-color-accent-sl-dark2: #783bb5;
-  --custom-color-accent-sl-dark3: #23102e;
-  --custom-color-accent-sl-dark4: #8e65be;
-  --custom-color-accent-sl-light-t: rgba(137, 67, 210, 0.48);
-  --custom-color-accent-sl-light-t2: rgba(121, 47, 176, 0.36);
-  --custom-color-accent-sl-dark-t: rgba(80, 25, 120, 0.48);
-  --custom-color-accent-sl-dark-t2: rgba(80, 25, 120, 0.3);
-  --custom-color-accent-sl-dark-t3: rgba(39, 26, 49, 0.55);
-  --custom-color-accent-sl-dark-t4: rgba(39, 20, 56, 0.55);
-  --custom-color-sl-slider1: #792fb0;
-  --custom-color-sl-slider2: #b57bed;
-  --custom-color-sl-slider3: #501978;
-  --custom-color-sl-slider4: #8943d2;
-  --default-tsv-tint: #792fb0;
-  --default-tsv-tint2: #792fb0;
+/* Accent (switches, icons, links, sliders, highlights) / Akzent (Schalter, Icons, Links, Slider, Markierungen) – Default / Standard: #8943d2 */
+  --dgc-accent-hue: 269.37063; /* Default / Standard: 269.37063 */
+  --dgc-accent-saturation: 61.37339%; /* Default / Standard: 61.37339% */
+  --dgc-accent-lightness: 54.31373%; /* Default / Standard: 54.31373% */
 
-  /* Textfarben */
-  --custom-color-secondary-text: #a49fac;
-  --custom-color-secondary-text2: #9e96a7;
+/* Secondary text (subtitles, button labels) / Nebentext (Untertitel, Button-Text) – Default / Standard: #a49fac */
+  --dgc-text-hue: 263.07692; /* Default / Standard: 263.07692 */
+  --dgc-text-saturation: 7.26257%; /* Default / Standard: 7.26257% */
+  --dgc-text-lightness: 64.90196%; /* Default / Standard: 64.90196% */
 
-  /* Rahmen und Trennlinien */
-  --custom-value-sl-dark13: #6f5695;
+/* Borders and separators / Rahmen und Trennlinien – Default / Standard: #6f5695 */
+  --dgc-border-hue: 263.80952; /* Default / Standard: 263.80952 */
+  --dgc-border-saturation: 26.80851%; /* Default / Standard: 26.80851% */
+  --dgc-border-lightness: 46.07843%; /* Default / Standard: 46.07843% */
+}
+/* End of color settings / Ende der Farbeinstellungen */
 
-  /* Statusfarben bleiben vorerst bei TeamSpeak-Standardwerten. */
+:root,
+::after,
+::before {
+/* Main backgrounds / Haupt-Hintergründe */
+  --custom-value-sl-dark1: hsl(calc(var(--dgc-bg-hue) + 11.66667), clamp(0%, calc(var(--dgc-bg-saturation) - 6.41026%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) - 2.94118%), 100%));
+  --custom-value-sl-dark2: hsl(calc(var(--dgc-bg-hue) + 0.95238), clamp(0%, calc(var(--dgc-bg-saturation) - 5.12821%), 100%), var(--dgc-bg-lightness));
+  --custom-value-sl-dark3: hsl(calc(var(--dgc-bg-hue) - 3.33333), clamp(0%, calc(var(--dgc-bg-saturation) - 3.84615%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 2.54902%), 100%));
+  --custom-value-sl-dark4: hsl(calc(var(--dgc-bg-hue) + 6.66667), clamp(0%, calc(var(--dgc-bg-saturation) - 3.92799%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 1.56863%), 100%));
+  --custom-value-sl-dark5: hsl(calc(var(--dgc-bg-hue) - 0.60606), clamp(0%, calc(var(--dgc-bg-saturation) - 5.61661%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 4.70588%), 100%));
+  --custom-value-sl-dark6: hsl(calc(var(--dgc-bg-hue) - 3.33333), clamp(0%, calc(var(--dgc-bg-saturation) - 5.57692%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 8.03922%), 100%));
+  --custom-value-sl-dark7: hsl(calc(var(--dgc-bg-hue) + 2.66667), clamp(0%, calc(var(--dgc-bg-saturation) - 8.79121%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 12.94118%), 100%));
+  --custom-value-sl-dark8: hsla(calc(var(--dgc-bg-hue) + 0.46948), clamp(0%, calc(var(--dgc-bg-saturation) + 25.2224%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 21.17647%), 100%), 0.18);
+  --custom-value-sl-dark9: hsl(var(--dgc-bg-hue), clamp(0%, calc(var(--dgc-bg-saturation) + 5.34413%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 10.98039%), 100%));
+  --custom-value-sl-dark10: hsl(calc(var(--dgc-bg-hue) + 2.89308), clamp(0%, calc(var(--dgc-bg-saturation) + 24.67082%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 14.11765%), 100%));
+  --custom-value-sl-dark11: hsl(calc(var(--dgc-bg-hue) + 5.4902), clamp(0%, calc(var(--dgc-bg-saturation) + 25.49451%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 6.07843%), 100%));
+  --custom-value-sl-dark12: hsla(calc(var(--dgc-bg-hue) - 2.42424), clamp(0%, calc(var(--dgc-bg-saturation) + 27.69231%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 17.84314%), 100%), 0.74);
+  --custom-value-sl-dark14: hsla(calc(var(--dgc-bg-hue) - 2.44224), clamp(0%, calc(var(--dgc-bg-saturation) + 29.25468%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 30.19608%), 100%), 0.18);
+  --custom-value-sl-dark15: hsl(calc(var(--dgc-bg-hue) + 0.08439), clamp(0%, calc(var(--dgc-bg-saturation) + 37.22842%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 18.03922%), 100%));
+  --custom-value-sl-dark16: hsl(calc(var(--dgc-bg-hue) + 1.83908), clamp(0%, calc(var(--dgc-bg-saturation) + 21.53846%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 17.84314%), 100%));
+  --custom-value-sl-dark17: hsl(var(--dgc-bg-hue), clamp(0%, calc(var(--dgc-bg-saturation) + 25.69155%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 32.15686%), 100%));
+  --custom-value-sl-dark18: hsl(calc(var(--dgc-bg-hue) - 10.83333), clamp(0%, calc(var(--dgc-bg-saturation) - 2.02429%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) - 0.19608%), 100%));
+  --custom-value-sl-dark19: hsl(calc(var(--dgc-bg-hue) - 7.61905), clamp(0%, calc(var(--dgc-bg-saturation) + 4.92308%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) - 2.7451%), 100%));
+  --custom-value-sl-dark20: hsl(calc(var(--dgc-bg-hue) + 1.66667), clamp(0%, calc(var(--dgc-bg-saturation) + 20.82552%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 8.43137%), 100%));
+  --custom-value-sl-dark21: hsl(calc(var(--dgc-bg-hue) + 0.95238), clamp(0%, calc(var(--dgc-bg-saturation) + 20.67308%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 4.90196%), 100%));
+  --custom-value-sl-dark22: hsl(calc(var(--dgc-bg-hue) + 0.57971), clamp(0%, calc(var(--dgc-bg-saturation) + 7.58974%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 7.05882%), 100%));
+  --custom-value-sl-dark23: hsl(var(--dgc-bg-hue), var(--dgc-bg-saturation), var(--dgc-bg-lightness));
 
-  /* Sonstige Theme-Werte */
+/* Accent colors / Akzentfarben */
+  --custom-color-accent-sl-light: hsl(var(--dgc-accent-hue), var(--dgc-accent-saturation), var(--dgc-accent-lightness));
+  --custom-color-accent-sl-light2: hsl(calc(var(--dgc-accent-hue) + 5.04798), clamp(0%, calc(var(--dgc-accent-saturation) - 3.52586%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 10.58824%), 100%));
+  --custom-color-accent-sl-light3: hsl(calc(var(--dgc-accent-hue) + 4.91508), clamp(0%, calc(var(--dgc-accent-saturation) - 3.83914%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 25.68627%), 100%));
+  --custom-color-accent-sl-light4: hsl(calc(var(--dgc-accent-hue) + 1.15569), clamp(0%, calc(var(--dgc-accent-saturation) + 14.62661%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) + 16.27451%), 100%));
+  --custom-color-accent-sl-light5: hsl(calc(var(--dgc-accent-hue) + 7.02281), clamp(0%, calc(var(--dgc-accent-saturation) - 2.15009%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 34.11765%), 100%));
+  --custom-color-accent-sl-light6: hsl(calc(var(--dgc-accent-hue) - 1.00699), clamp(0%, calc(var(--dgc-accent-saturation) + 10.05518%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) + 30.58824%), 100%));
+  --custom-color-accent-sl-dark: hsl(calc(var(--dgc-accent-hue) + 5.36621), clamp(0%, calc(var(--dgc-accent-saturation) + 4.14385%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 25.88235%), 100%));
+  --custom-color-accent-sl-dark2: hsl(calc(var(--dgc-accent-hue) + 0.62937), clamp(0%, calc(var(--dgc-accent-saturation) - 10.54006%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 7.2549%), 100%));
+  --custom-color-accent-sl-dark3: hsl(calc(var(--dgc-accent-hue) + 8.62937), clamp(0%, calc(var(--dgc-accent-saturation) - 12.98629%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 42.15686%), 100%));
+  --custom-color-accent-sl-dark4: hsl(calc(var(--dgc-accent-hue) - 1.73018), clamp(0%, calc(var(--dgc-accent-saturation) - 20.73412%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) + 2.7451%), 100%));
+  --custom-color-accent-sl-light-t: hsla(var(--dgc-accent-hue), var(--dgc-accent-saturation), var(--dgc-accent-lightness), 0.48);
+  --custom-color-accent-sl-light-t2: hsla(calc(var(--dgc-accent-hue) + 5.04798), clamp(0%, calc(var(--dgc-accent-saturation) - 3.52586%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 10.58824%), 100%), 0.36);
+  --custom-color-accent-sl-dark-t: hsla(calc(var(--dgc-accent-hue) + 5.36621), clamp(0%, calc(var(--dgc-accent-saturation) + 4.14385%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 25.88235%), 100%), 0.48);
+  --custom-color-accent-sl-dark-t2: hsla(calc(var(--dgc-accent-hue) + 5.36621), clamp(0%, calc(var(--dgc-accent-saturation) + 4.14385%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 25.88235%), 100%), 0.3);
+  --custom-color-accent-sl-dark-t3: hsla(calc(var(--dgc-accent-hue) + 4.54241), clamp(0%, calc(var(--dgc-accent-saturation) - 30.70672%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 39.60784%), 100%), 0.55);
+  --custom-color-accent-sl-dark-t4: hsla(calc(var(--dgc-accent-hue) + 2.29604), clamp(0%, calc(var(--dgc-accent-saturation) - 14.00497%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 39.41176%), 100%), 0.55);
+  --custom-color-sl-slider1: hsl(calc(var(--dgc-accent-hue) + 5.04798), clamp(0%, calc(var(--dgc-accent-saturation) - 3.52586%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 10.58824%), 100%));
+  --custom-color-sl-slider2: hsl(calc(var(--dgc-accent-hue) + 1.15569), clamp(0%, calc(var(--dgc-accent-saturation) + 14.62661%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) + 16.27451%), 100%));
+  --custom-color-sl-slider3: hsl(calc(var(--dgc-accent-hue) + 5.36621), clamp(0%, calc(var(--dgc-accent-saturation) + 4.14385%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 25.88235%), 100%));
+  --custom-color-sl-slider4: hsl(var(--dgc-accent-hue), var(--dgc-accent-saturation), var(--dgc-accent-lightness));
+  --default-tsv-tint: hsl(calc(var(--dgc-accent-hue) + 5.04798), clamp(0%, calc(var(--dgc-accent-saturation) - 3.52586%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 10.58824%), 100%));
+  --default-tsv-tint2: hsl(calc(var(--dgc-accent-hue) + 5.04798), clamp(0%, calc(var(--dgc-accent-saturation) - 3.52586%), 100%), clamp(0%, calc(var(--dgc-accent-lightness) - 10.58824%), 100%));
+
+/* Text colors / Textfarben */
+  --custom-color-secondary-text: hsl(var(--dgc-text-hue), var(--dgc-text-saturation), var(--dgc-text-lightness));
+  --custom-color-secondary-text2: hsl(calc(var(--dgc-text-hue) + 5.15837), clamp(0%, calc(var(--dgc-text-saturation) + 1.54572%), 100%), clamp(0%, calc(var(--dgc-text-lightness) - 2.7451%), 100%));
+
+/* Borders and separators / Rahmen und Trennlinien */
+  --custom-value-sl-dark13: hsl(var(--dgc-border-hue), var(--dgc-border-saturation), var(--dgc-border-lightness));
+
+/* Status colors use TeamSpeak defaults. / Statusfarben bleiben vorerst bei TeamSpeak-Standardwerten. */
+
+/* Other theme values / Sonstige Theme-Werte */
   --custom-value-scrollbar-width: 8px;
   --custom-value-scrollbar-width2: 10px;
+  --ts-tree-channel-bg-start: var(--custom-value-sl-dark20) !important;
+  --ts-tree-channel-bg-end: var(--custom-value-sl-dark9) !important;
 }
 
 :root,
 ::after,
 ::before {
-  /* Haupt-Hintergründe */
+/* Main backgrounds / Haupt-Hintergründe */
   --tsv-chat-remote-bg: var(--custom-value-sl-dark4) !important;
   --tsv-chat-self-bg: var(--custom-value-sl-dark14) !important;
   --tsv-chat-deleted-bg: var(--custom-value-sl-dark4) !important;
@@ -81,7 +128,6 @@
   --strong-bg: var(--custom-value-sl-dark1) !important;
   --ts-new-header-bg: var(--custom-value-sl-dark23) !important;
   --tsv-chat-widget-bg: var(--custom-value-sl-dark5) !important;
-  --tsv-deviant-bg: linear-gradient(55deg, var(--custom-value-sl-dark7), var(--custom-value-sl-dark12)) !important;
   --tsv-servertree-bg-gradient: linear-gradient(25deg, var(--custom-value-sl-dark5) 0%, var(--custom-value-sl-dark6) 60%) !important;
   --tsv-view-header-bg: linear-gradient(45deg, var(--custom-value-sl-dark11), var(--custom-value-sl-dark1)) !important;
   --tsv-view-header-gradient-start: var(--custom-value-sl-dark11) !important;
@@ -89,27 +135,27 @@
   --tsv-server-header-gradient-end: var(--custom-value-sl-dark11) !important;
   --tsv-side-bar-bg-gradient-bottom: var(--custom-value-sl-dark23) !important;
   --ts-tree-badges-bg: var(--custom-value-sl-dark21) !important;
-  --tsv-preview-bg: linear-gradient(55deg, var(--custom-value-sl-dark7), var(--custom-value-sl-dark12)) !important;
   --tsv-highlight-header-bg: linear-gradient(to right, var(--custom-color-accent-sl-dark-t), var(--custom-value-sl-dark5)) !important;
   --tsv-context-menu-item-selection: var(--custom-value-sl-dark7) !important;
   --card-background: var(--custom-value-sl-dark5) !important;
   --card-hover-background: var(--custom-value-sl-dark7) !important;
+  
 
-  /* Akzentfarben */
+/* Accent colors / Akzentfarben */
   --tsv-tint: var(--custom-color-accent-sl-light2) !important;
   --tsv-tint2: var(--custom-color-accent-sl-light2) !important;
   --tsv-control-handle-active-bg: var(--custom-color-accent-sl-light2) !important;
-  --tsv-button-bg: rgba(67, 26, 101, 0.58) !important;
-  --tsv-button-hover-bg: rgba(79, 31, 115, 0.72) !important;
   --ts-menu-action-color: var(--custom-color-accent-sl-dark2) !important;
   --tsv-highlight-color: var(--custom-color-accent-sl-light4) !important;
   --ts-drag-border: var(--custom-color-accent-sl-light2) !important;
   --ts-select-arrow-color: var(--custom-color-accent-sl-light3) !important;
-  --tsv-button-filled-bg: linear-gradient(135deg, rgba(106, 48, 156, 0.78), rgba(48, 16, 66, 0.82)) !important;
-  --tsv-button-filled-disabled-bg: linear-gradient(135deg, var(--custom-color-accent-sl-dark-t), var(--custom-value-sl-dark7)) !important;
   --highlight-outline-color: var(--custom-color-accent-sl-dark-t) !important;
+/* Button fallback rules / Ersatzregeln für Schaltflächen */
+  --tsv-button-filled-bg: linear-gradient(135deg, hsla(calc(var(--dgc-bg-hue) - 2.33333), clamp(0%, calc(var(--dgc-bg-saturation) + 25.31017%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 16.66667%), 100%), 0.568), hsla(calc(var(--dgc-bg-hue) - 1.99005), clamp(0%, calc(var(--dgc-bg-saturation) + 24.44081%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 20%), 100%), 0.541)) !important;
+  --tsv-button-filled-disabled-bg: linear-gradient(135deg, var(--custom-color-accent-sl-dark-t), var(--Button-background)) !important;
+/* End of button fallback rules / Ende der Ersatzregeln für Schaltflächen */
 
-  /* Textfarben */
+/* Text colors / Textfarben */
   --tsv-chat-deleted-font-color: #da3250 !important;
   --tsv-chat-link-color: var(--custom-color-accent-sl-light) !important;
   --tsv-chat-remote-font-color: var(--tsv-font-color) !important;
@@ -117,10 +163,10 @@
   --ts-chat-system-highsl-light-text-color: var(--custom-color-accent-sl-light3) !important;
   --tsv-font-color: #d7d4dd !important;
   --tsv-font-subtitle-color: #b9b2c1 !important;
-  --ts-third-font-color: #b893e2 !important;
+  --ts-third-font-color: hsl(calc(var(--dgc-text-hue) + 5.02434), clamp(0%, calc(var(--dgc-text-saturation) + 50.40166%), 100%), clamp(0%, calc(var(--dgc-text-lightness) + 8.23529%), 100%)) !important;
   --ts-chat-system-message-color: #dfdfdf0c !important;
 
-  /* Rahmen und Trennlinien */
+/* Borders and separators / Rahmen und Trennlinien */
   --tsv-separation-border: none !important;
   --tsv-context-menu-border: var(--custom-value-sl-dark13) !important;
   --presence-separator-presence: var(--custom-value-sl-dark13) !important;
@@ -128,9 +174,19 @@
   --card-outline: var(--custom-value-sl-dark13) !important;
   --tsv-unrelated-activity-header-bg: none !important;
 
-  /* Statusfarben bleiben vorerst bei TeamSpeak-Standardwerten. */
+/* Status colors use TeamSpeak defaults. / Statusfarben bleiben vorerst bei TeamSpeak-Standardwerten. */
 
-  /* Sonstige Theme-Werte */
+/* Buttons / Schaltflächen */
+  --Button-background: hsla(calc(var(--dgc-bg-hue) - 1.66667), clamp(0%, calc(var(--dgc-bg-saturation) + 24.2915%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 7.2549%), 100%), 0.48) !important;
+  --Button-background-hover: hsla(calc(var(--dgc-bg-hue) - 1.79487), clamp(0%, calc(var(--dgc-bg-saturation) + 67.62075%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 9.21569%), 100%), 0.466) !important;
+  --Button-Text-color: hsl(calc(var(--dgc-text-hue) - 1.7866), clamp(0%, calc(var(--dgc-text-saturation) + 83.9139%), 100%), clamp(0%, calc(var(--dgc-text-lightness) + 21.76471%), 100%)) !important;
+  --Button-Text-color-hover: rgb(204, 204, 204) !important;
+  --tsv-deviant-bg: linear-gradient(55deg, var(--custom-value-sl-dark16), var(--Button-background)) !important; /* Change / Änderung */
+  /*--tsv-preview-bg: linear-gradient(55deg, var(--custom-value-sl-dark7), var(--custom-value-sl-dark12)) !important; */ /* Change / Änderung */
+  /*--tsv-button-bg: rgba(67, 26, 101, 0.58) !important;*/ /* Change / Änderung */
+  /*--tsv-button-hover-bg: rgba(79, 31, 115, 0.72) !important;*/ /* Change / Änderung */
+
+  /* Other theme values / Sonstige Theme-Werte */
   --tsv-sl-slider-track-bg: var(--custom-value-sl-dark2) !important;
   --tsv-client-silent--gradient-start: var(--tsv-bg) !important;
   --tsv-client-silent--gradient-stop: var(--tsv-contrast-bg) !important;
@@ -140,36 +196,126 @@
   --tsv-scrollbar-chunks--bg-2: var(--custom-color-accent-sl-dark-t) !important;
 }
 
-/* BODY */
+/* Main background / Hintergrund des Hauptbereichs */
 .tsv-body-background {
   background: linear-gradient(135deg, var(--custom-value-sl-dark23), var(--custom-value-sl-dark1)) !important;
   border: 1px solid var(--custom-color-accent-sl-dark-t4) !important;
 }
 
-/* CHANGE OPACITY OF CHANNELS */
+/* Button group / Schaltflächengruppe */
+
+.tsv-item-highlight {
+  background: linear-gradient(135deg, var(--custom-color-accent-sl-dark-t2), var(--Button-background)) !important;
+  /*background: var(--Button-background) !important;*/
+  border: 1px solid var(--custom-color-accent-sl-light3) !important;
+  backdrop-filter: blur(8px) saturate(135%);
+  -webkit-backdrop-filter: blur(8px) saturate(135%);
+}
+
+div.tsv-button.tsv-button-filled {
+  background: var(--Button-background) !important;
+  border: 1px solid var(--custom-color-accent-sl-light3) !important;
+  border-radius: 20px !important;
+  color: var(--Button-Text-color) !important;
+  backdrop-filter: blur(8px) saturate(135%);
+  -webkit-backdrop-filter: blur(8px) saturate(135%);
+}
+
+div.tsv-button.tsv-button-filled:hover {
+  background: var(--Button-background-hover) !important;
+  border: 1px solid var(--custom-color-accent-sl-light4) !important;
+  border-radius: 20px !important;
+  color: var(--Button-Text-color-hover) !important;
+}
+
+div.tsv-button.tsv-button-gray {
+  background: var(--Button-background) !important;
+  border: 1px solid var(--custom-color-accent-sl-light3) !important;
+  border-radius: 20px !important;
+  backdrop-filter: blur(8px) saturate(135%);
+  -webkit-backdrop-filter: blur(8px) saturate(135%);
+  color: var(--Button-Text-color) !important;
+}
+
+div.tsv-button.tsv-button-gray:hover {
+  background: var(--Button-background-hover) !important;
+  border: 1px solid var(--custom-color-accent-sl-light4) !important;
+  border-radius: 20px !important;
+  color: var(--Button-Text-color-hover) !important;
+}
+
+.tsv-item.tsv-item-accessory-clearance {
+  background: var(--Button-background) !important;
+  border: 1px solid var(--custom-color-accent-sl-light3) !important;
+  border-radius: 10px !important;
+  color: var(--Button-Text-color) !important;
+  backdrop-filter: blur(8px) saturate(135%);
+  -webkit-backdrop-filter: blur(8px) saturate(135%);
+}
+
+.tsv-item.tsv-item-accessory-clearance:hover {
+  background: var(--Button-background-hover) !important;
+  border: 1px solid var(--custom-color-accent-sl-light4) !important;
+  border-radius: 10px !important;
+  color: var(--Button-Text-color-hover) !important;
+}
+
+div.tsv-search-bar {
+  background: var(--Button-background) !important;
+  border: 1px solid var(--custom-color-accent-sl-light3) !important;
+  border-radius: 10px !important;
+  backdrop-filter: blur(8px) saturate(135%);
+  -webkit-text-fill-color: var(--Button-Text-color) !important;
+  -webkit-backdrop-filter: blur(8px) saturate(135%);
+}
+
+div.tsv-tool-button.filled {
+  background: var(--Button-background) !important;
+  border: 1px solid var(--custom-color-accent-sl-light3) !important;
+  border-radius: 20px !important;
+  color: var(--Button-Text-color) !important;
+  backdrop-filter: blur(8px) saturate(135%);
+  -webkit-backdrop-filter: blur(8px) saturate(135%);
+  -webkit-text-fill-color: var(--Button-Text-color) !important;
+}
+
+div.tsv-tool-button.filled:hover {
+  background: var(--Button-background-hover) !important;
+  border: 1px solid var(--custom-color-accent-sl-light4) !important;
+  border-radius: 20px !important;
+  color: var(--Button-Text-color-hover) !important;
+  -webkit-text-fill-color: var(--Button-Text-color-hover) !important;
+}
+
+/* Channel background opacity / Deckkraft der Kanalhintergründe */
 .ts-server-tree-item-background-no-image {
   background: linear-gradient(90deg, var(--tsv-shaded-bg) 50% 0, var(--tsv-contrast-bg) var(--tsv-padding-h) 5%, var(--tsv-shaded-bg) 0%, transparent) !important;
   opacity: 40% !important;
 }
+/* Channel background / Kanalhintergrund (ts-tree-channel-bg) */
+.ts-tree-channel-bg {
+  background: linear-gradient(90deg, var(--ts-tree-channel-bg-start) 50% 0, var(--ts-tree-channel-bg-end) 5%, transparent) !important;
+  opacity: 40% !important;
+}
 
-/* COMMUNITY BUTTON */
+/* Community button / Community-Schaltfläche */
 div.ts-join-community {
   visibility: hidden;
   position: fixed;
 }
-/* CHANGE (team)speak COLOR */
+/* TeamSpeak logo color / Farbe des TeamSpeak-Logos */
 .ts-title-logo {
   --tsv-icon-tint: var(--custom-value-sl-dark17) !important;
 }.ts-title-logo :hover {
   --tsv-icon-tint: var(--custom-color-accent-sl-light4) !important;
 }
 
-/* SERVER CHAT MOVE */
+/* Server list indentation / Einrückung in der Serverliste */
 .tsv-activity-group-list > li li:not(:first-child) {
   padding-left: calc(var(--tsv-padding-h) + 10px) !important;
 }
 
-/* ATTACHMENTS HIGHT */
+/* Attachment height / Höhe der Anhänge */
 .ts-chat-message-attachment-myts-file.isImage {
   height: unset !important;
 }
@@ -178,7 +324,7 @@ div.ts-join-community {
   height: unset !important;
 }
 
-/* TAB BAR */
+/* Tab bar / Tab-Leiste */
 .tsv-bar.tsv-tabs {
   gap: 6px !important;
 }
@@ -193,14 +339,14 @@ div.ts-join-community {
 }
 
 .tsv-tab-item {
-  background: rgba(39, 20, 56, 0.48) !important;
+  background: hsla(calc(var(--dgc-bg-hue) - 1.66667), clamp(0%, calc(var(--dgc-bg-saturation) + 24.2915%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 7.2549%), 100%), 0.48) !important;
   border: 1px solid var(--custom-color-accent-sl-light3) !important;
   border-radius: 6px !important;
   backdrop-filter: blur(8px) saturate(135%);
   -webkit-backdrop-filter: blur(8px) saturate(135%);
 }
 .tsv-tab-item:hover {
-  background: rgba(78, 39, 115, 0.62) !important;
+  /*background: rgba(78, 39, 115, 0.62) !important;*/
   border: 1px solid var(--custom-color-accent-sl-light4) !important;
   border-radius: 6px !important;
 }
@@ -209,47 +355,47 @@ div.ts-join-community {
   width: 100% !important;
 }
 
-/* SELF */
+/* Nested cards / Verschachtelte Karten */
 .tsv-activity-secondary .ts-card.nested,.tsv-activity-secondary .ts-simple-card.nested,.tsv-sidebar .ts-card.nested,.tsv-sidebar .ts-simple-card.nested {
-  background-color: rgba(39, 20, 56, 0.42);
-  border: 1px solid rgba(181, 123, 237, 0.2);
+  background-color: hsla(calc(var(--dgc-bg-hue) - 1.66667), clamp(0%, calc(var(--dgc-bg-saturation) + 24.2915%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 7.2549%), 100%), 0.42);
+  border: 1px solid hsla(calc(var(--dgc-border-hue) + 6.71679), clamp(0%, calc(var(--dgc-border-saturation) + 49.19149%), 100%), clamp(0%, calc(var(--dgc-border-lightness) + 24.5098%), 100%), 0.2);
   backdrop-filter: blur(8px) saturate(135%);
   -webkit-backdrop-filter: blur(8px) saturate(135%);
 }
 
-/* SERVER TREE HORIZONTAL LINE */
+/* Server tree separator / Trennlinie im Serverbaum */
 .tsv-footer::before {
   border-top-color: var(--custom-value-sl-dark13) !important;
 }
 
-/* SPACER GRADIENT */
+/* Spacer gradient / Verlauf der Abstandshalter */
 
 .ts-server-tree-item-leaf.spacer .ts-server-tree-item-background-no-image,
 .ts-server-tree-item-leaf.spacer .tsv-item-highsl-light {
   background: linear-gradient(-115deg, var(--custom-color-accent-sl-dark-t3), var(--custom-color-accent-sl-dark-t4)) !important;
 }
 
-/* BACKGROUND COLOR */
+/* Background color / Hintergrundfarbe */
 
 .tsv-sidebar .tsv-body-background {
-  background-image: linear-gradient(135deg, rgba(39, 20, 56, 0.45), rgba(13, 10, 14, 0.92)) !important;
+  background-image: linear-gradient(135deg, hsla(calc(var(--dgc-bg-hue) - 1.66667), clamp(0%, calc(var(--dgc-bg-saturation) + 24.2915%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 7.2549%), 100%), 0.45), hsla(calc(var(--dgc-bg-hue) + 11.66667), clamp(0%, calc(var(--dgc-bg-saturation) - 6.41026%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) - 2.94118%), 100%), 0.92)) !important;
   background-repeat: no-repeat !important;
 }
 
-/* Settings glass surface */
+/* Settings glass surface / Glasfläche der Einstellungen */
 .tsv-settings-categories {
-  background: linear-gradient(135deg, rgba(59, 35, 79, 0.55), rgba(13, 10, 14, 0.82)) !important;
+  background: linear-gradient(135deg, hsla(calc(var(--dgc-bg-hue) - 0.60606), clamp(0%, calc(var(--dgc-bg-saturation) + 15.51957%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 14.70588%), 100%), 0.55), hsla(calc(var(--dgc-bg-hue) + 11.66667), clamp(0%, calc(var(--dgc-bg-saturation) - 6.41026%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) - 2.94118%), 100%), 0.82)) !important;
   border: 1px solid var(--custom-color-accent-sl-dark-t4) !important;
   border-radius: 10px !important;
   backdrop-filter: blur(10px) saturate(135%);
   -webkit-backdrop-filter: blur(10px) saturate(135%);
 }
 
-/* ANIMATION HERO BUTTON */
+/* Hero button animation / Animation der Hauptschaltfläche */
 
 .tsv-button-hero  {
-  background: linear-gradient(-45deg, rgba(70, 26, 105, 0.68), rgba(98, 46, 147, 0.22)) !important;
-  border: 1px solid rgba(181, 123, 237, 0.48) !important;
+  background: linear-gradient(-45deg, hsla(calc(var(--dgc-bg-hue) + 0.08439), clamp(0%, calc(var(--dgc-bg-saturation) + 37.22842%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 18.03922%), 100%), 0.68), hsla(calc(var(--dgc-bg-hue) - 2.44224), clamp(0%, calc(var(--dgc-bg-saturation) + 29.25468%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 30.19608%), 100%), 0.22)) !important;
+  border: 1px solid hsla(calc(var(--dgc-border-hue) + 6.71679), clamp(0%, calc(var(--dgc-border-saturation) + 49.19149%), 100%), clamp(0%, calc(var(--dgc-border-lightness) + 24.5098%), 100%), 0.48) !important;
   border-radius: 8px !important;
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 4px 14px rgba(0, 0, 0, 0.28);
   backdrop-filter: blur(8px) saturate(140%);
@@ -276,22 +422,22 @@ div.ts-join-community {
   }
 }
 
-/* Server channel root glass surface */
+/* Server tree root glass surface / Glasfläche am Stamm des Serverbaums */
 
 .ts-server-tree-item-root {
-  background: linear-gradient(135deg, rgba(59, 35, 79, 0.5), rgba(13, 10, 14, 0.88)) !important;
+  background: linear-gradient(135deg, hsla(calc(var(--dgc-bg-hue) - 0.60606), clamp(0%, calc(var(--dgc-bg-saturation) + 15.51957%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) + 14.70588%), 100%), 0.5), hsla(calc(var(--dgc-bg-hue) + 11.66667), clamp(0%, calc(var(--dgc-bg-saturation) - 6.41026%), 100%), clamp(0%, calc(var(--dgc-bg-lightness) - 2.94118%), 100%), 0.88)) !important;
   border: 1px solid var(--custom-color-accent-sl-dark-t4) !important;
   backdrop-filter: blur(8px) saturate(135%);
   -webkit-backdrop-filter: blur(8px) saturate(135%);
 }
 
-/* DISCOVERY HEADER */
+/* Discovery header / Kopfbereich unter Entdecken */
 
 .ts-discovery-header.ts-default-background {
   background: linear-gradient(45deg, var(--tsv-server-header-gradient-start) 0%, var(--tsv-server-header-gradient-end) 100%) !important;
 }
 
-/* DASHBOARD */
+/* Dashboard / Übersicht */
 
 .tsv-dashboard-servers__content,
 .tsv-dashboard-chats,
@@ -300,20 +446,20 @@ div.ts-join-community {
   background: linear-gradient(45deg, var(--tsv-server-header-gradient-end) 0%, var(--strong-bg) 100%) !important;
 }
 
-/* SERVER TREE OUTLINE */
+/* Server tree outline / Umrandung des Serverbaums */
 .ts-server-header .tsv-view-banner.tsv-active .tsv-view-background::after,
 .ts-account-settings-view .tsv-view-banner.tsv-active .tsv-view-background::after {
   border: 1px solid var(--custom-value-sl-dark17) !important;
   border-radius: 10px !important;
 }
 
-/* LINK COLOR */
+/* Link color / Linkfarbe */
 
 .ts-chat-room-event-detailed .ts-chat-room-event-bubble a {
   color: var(--custom-color-accent-sl-light) !important;
 }
 
-/* ATTACHMENT BORDER */
+/* Attachment border / Rahmen für Anhänge */
 
 
 .ts-rendered-message:not(.ts-currently-referencing, .ts-chat-room-event-selected)
@@ -322,13 +468,13 @@ div.ts-join-community {
   border-color: var(--tsv-contrast-bg) !important;
 }
 
-/* BOLD STRENGTH */
+/* Bold font weight / Schriftstärke für Fettdruck */
 
 strong {
   font-weight: 700 !important;
 }
 
-/* REPLY & EDIT & MENTION */
+/* Replies, edits, and mentions / Antworten, Bearbeitungen und Erwähnungen */
 
 .ts-chat-room-event-bubble.self-mention {
   --tsv-chat-link-color: #e4e4e4 !important;
@@ -362,7 +508,7 @@ strong {
   color: #e4e4e4 !important;
 }
 
-/* TOGGLE */
+/* Toggle switch / Umschalter */
 
 .ts-toggle-inner.checked:after {
   background: var(--custom-color-accent-sl-light2) !important;
@@ -372,20 +518,20 @@ strong {
   border: 1px solid var(--custom-color-accent-sl-light2) !important;
 }
 
-/* INFO NOTE */
+/* Server info footer / Fußbereich der Serverinformationen */
 
 .tsv-server-info-footer {
   color: var(--tsv-font-subtitle-color) !important;
 }
 
-/* DRAG N DROP */
+/* Drag and drop / Ziehen und Ablegen */
 
 .ts-dnd-drag-into:after {
   background-color: var(--custom-color-accent-sl-dark-t) !important;
   border: 1px solid var(--custom-color-accent-sl-light) !important;
 }
 
-/* MULTISELECT */
+/* Multiple selection / Mehrfachauswahl */
 
 .ts-chat-room-event-compact.ts-chat-room-event-selected .ts-chat-message-compact-container .actual:before {
   box-shadow: 0 0 0 1px var(--custom-color-accent-sl-dark) !important;
@@ -420,14 +566,14 @@ strong {
   box-shadow: 0 0 0 1px var(--custom-color-accent-sl-dark) !important;
 }
 
-/* SERVER EVENTS */
+/* Server events / Serverereignisse */
 
 .ts-server-events-list li.ts-event-cyan,
 .ts-server-logs-list li.ts-event-cyan {
   border-left-color: var(--default-tsv-tint) !important;
 }
 
-/* SCROLLBAR */
+/* Scrollbar / Bildlaufleiste */
 
 ::-webkit-scrollbar-track {
   background: inherit;
@@ -450,7 +596,7 @@ strong {
   border: 1px solid var(--custom-color-accent-sl-light4) !important;
 }
 
-/* sl-slider */
+/* Segmented slider / Segmentierter Schieberegler */
 
 .ts-slider-segment-value.ts-slider-segment-value-on {
   background: linear-gradient(90deg, var(--custom-color-sl-slider1), var(--custom-color-sl-slider1)) border-box !important;
@@ -460,7 +606,7 @@ strong {
   background: linear-gradient(90deg, var(--custom-color-sl-slider2), var(--custom-color-sl-slider2)) border-box !important;
 }
 
-/* CHAT INPUT */
+/* Chat input / Chat-Eingabe */
 
 .ts-chat-input-container.focus,
 .ts-chat-input-container:hover {
@@ -473,7 +619,7 @@ strong {
   background-color: var(--custom-value-sl-dark7) !important;
 }
 
-/* BUBBLES */
+/* Chat bubbles / Chatblasen */
 
 .ts-chat-room-event-detailed:not(.ts-currently-referencing, .apparently-people-like-huge-faces) .ts-chat-room-event-bubble {
   background: var(--tsv-chat-self-bg) !important;

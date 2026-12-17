@@ -21,63 +21,93 @@
   "content": {
       "themes": [
           {
-              "name": "DarkGlassColors SeaGreen",
+              "name": "Dark SeaGreen",
               "source": "DarkGlassColors-Seagreen.css",
               "image": "DarkGlassColors-Seagreen.png",
               "apiVersion": 1
           },
           {
-              "name": "DarkGlassColors Green",
+              "name": "Green",
               "source": "DarkGlassColors-Green.css",
               "image": "DarkGlassColors-Green.png",
               "apiVersion": 1
           },
           {
-              "name": "DarkGlassColors Red",
+              "name": "Dark Red",
               "source": "DarkGlassColors-Red.css",
               "image": "DarkGlassColors-Red.png",
               "apiVersion": 1
           },
           {
-              "name": "DarkGlassColors Gray",
+              "name": "Dark Gray",
               "source": "DarkGlassColors-Gray.css",
               "image": "DarkGlassColors-Gray.png",
               "apiVersion": 1
           },
           {
-              "name": "DarkGlassColors DarkGreen",
+              "name": "Dark Green",
               "source": "DarkGlassColors-DarkGreen.css",
               "image": "DarkGlassColors-DarkGreen.png",
               "apiVersion": 1
           },
           {
-              "name": "DarkGlassColors DarkOrange",
+              "name": "Dark Orange",
               "source": "DarkGlassColors-DarkOrange.css",
               "image": "DarkGlassColors-DarkOrange.png",
               "apiVersion": 1
           },
           {
-              "name": "DarkGlassColors DarkPurple",
+              "name": "Dark Purple",
               "source": "DarkGlassColors-DarkPurple.css",
               "image": "DarkGlassColors-DarkPurple.png",
               "apiVersion": 1
           },
           {
-              "name": "DarkGlassColors DarkPink",
+              "name": "Dark Pink",
               "source": "DarkGlassColors-DarkPink.css",
               "image": "DarkGlassColors-DarkPink.png",
               "apiVersion": 1
           },
           {
-              "name": "DarkGlassColors DarkCyan",
+              "name": "Dark Cyan",
               "source": "DarkGlassColors-DarkCyan.css",
               "image": "DarkGlassColors-DarkCyan.png",
               "apiVersion": 1
           },
           {
-              "name": "DarkGlassColors DarkBlue",
+              "name": "Dark Blue",
               "source": "DarkGlassColors-DarkBlue.css",
               "image": "DarkGlassColors-DarkBlue.png",
+              "apiVersion": 1
+          },
+          {
+              "name": "Dark Amber",
+              "source": "DarkGlassColors-DarkAmber.css",
+              "image": "DarkGlassColors-DarkAmber.png",
+              "apiVersion": 1
+          },
+          {
+              "name": "Dark Coral",
+              "source": "DarkGlassColors-DarkCoral.css",
+              "image": "DarkGlassColors-DarkCoral.png",
+              "apiVersion": 1
+          },
+          {
+              "name": "Dark Indigo",
+              "source": "DarkGlassColors-DarkIndigo.css",
+              "image": "DarkGlassColors-DarkIndigo.png",
+              "apiVersion": 1
+          },
+          {
+              "name": "Dark Magenta",
+              "source": "DarkGlassColors-DarkMagenta.css",
+              "image": "DarkGlassColors-DarkMagenta.png",
+              "apiVersion": 1
+          },
+          {
+              "name": "Dark Turquoise",
+              "source": "DarkGlassColors-DarkTurquoise.css",
+              "image": "DarkGlassColors-DarkTurquoise.png",
               "apiVersion": 1
           }
       ]
