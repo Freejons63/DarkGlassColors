@@ -18,10 +18,10 @@ Various colour themes for TeamSpeak 6.
 
 ## Customize colors / Farben anpassen
 
-**English:** Open the CSS file for your active DarkGlassColors variant and edit the **YOUR COLORS / DEINE FARBEN** block at the top. Each variant has its own hue, saturation, and lightness settings for backgrounds, accents, secondary text, and borders. The comments beside each setting show the original values so you can restore them.
+**English:** Open the CSS file for your active DarkGlassColors variant in a text editor such as [Visual Studio Code (VS Code)](https://code.visualstudio.com/) or [Notepad++](https://notepad-plus-plus.org/) (Windows only). Edit the **YOUR COLORS / DEINE FARBEN** block at the top. Each variant has its own hue, saturation, and lightness settings for backgrounds, accents, secondary text, and borders. The comments beside each setting show the original values so you can restore them.
 
 Save the CSS file and reload the theme if needed. These settings are edited in the file, not in TeamSpeak's Appearance menu. Back up your values before updating the extension.
 
-**Deutsch:** Öffne die CSS-Datei deiner aktiven DarkGlassColors-Variante und bearbeite oben den Block **YOUR COLORS / DEINE FARBEN**. Für Hintergrund, Akzent, Nebentext und Rahmen kannst du Farbton, Sättigung und Helligkeit getrennt einstellen. Die Kommentare neben den Einstellungen zeigen die ursprünglichen Werte, falls du sie wiederherstellen möchtest.
+**Deutsch:** Öffne die CSS-Datei deiner aktiven DarkGlassColors-Variante in einem Texteditor wie [Visual Studio Code (VS Code)](https://code.visualstudio.com/) oder [Notepad++](https://notepad-plus-plus.org/) (nur unter Windows). Bearbeite oben den Block **YOUR COLORS / DEINE FARBEN**. Für Hintergrund, Akzent, Nebentext und Rahmen kannst du Farbton, Sättigung und Helligkeit getrennt einstellen. Die Kommentare neben den Einstellungen zeigen die ursprünglichen Werte, falls du sie wiederherstellen möchtest.
 
 Speichere die CSS-Datei und lade das Theme bei Bedarf neu. Die Farben werden direkt in der Datei angepasst, nicht im TeamSpeak-Menü **Darstellung**. Sichere deine Werte vor einem Update der Erweiterung.
