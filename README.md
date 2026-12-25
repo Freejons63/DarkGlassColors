@@ -5,6 +5,8 @@
 # DarkGlassColors TS6 Theme
 Various colour themes for TeamSpeak 6.
 
+https://github.com/Freejons63/DarkGlassColors/blob/main/Pictures/DarkGlassColors-DarkBlue.png
+
 ## Installation
 </div>
 
