@@ -5,9 +5,11 @@
 # DarkGlassColors TS6 Theme
 Various colour themes for TeamSpeak 6.
 
-https://github.com/Freejons63/DarkGlassColors/blob/main/Pictures/DarkGlassColors-DarkBlue.png
+<img src="https://github.com/Freejons63/DarkGlassColors/blob/main/Pictures/DarkGlassColors-DarkBlue.png" width="100%" height="100%">
 
-https://github.com/Freejons63/DarkGlassColors/blob/main/Pictures/DarkGlassColors-DarkCyan.png
+<img src="https://github.com/Freejons63/DarkGlassColors/blob/main/Pictures/DarkGlassColors-DarkCyan.png" width="100%" height="100%">
+
+<img src="https://github.com/Freejons63/DarkGlassColors/blob/main/Pictures/DarkGlassColors-All-Colors.png" width="100%" height="100%">
 
 ## Installation
 </div>
