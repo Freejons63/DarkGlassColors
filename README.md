@@ -1,14 +1,24 @@
 <div align="center">
 
-<img src="https://github.com/Freejons63/DarkGlassColors/blob/main/Pictures/preview.png" width="100%" height="100%">
+<img src="https://github.com/Freejons63/DarkGlassColors/blob/main/Pictures/preview.png" width="90%" height="90%">
 
 # DarkGlassColors TS6 Theme
 Various colour themes for TeamSpeak 6.
+<h1>DarkGlassColors-DarkBlue</h1>
+<img src="https://github.com/Freejons63/DarkGlassColors/blob/main/Pictures/DarkGlassColors-DarkBlue.png" width="90%" height="90%">
 
-## Installation
+<a href="https://github.com/Freejons63/DarkGlassColors/tree/main#How to install">How to install</a>
+<h1>DarkGlassColors-DarkCyan</h1>
+<img src="https://github.com/Freejons63/DarkGlassColors/blob/main/Pictures/DarkGlassColors-DarkCyan.png" width="90%" height="90%">
+
+<a href="https://github.com/Freejons63/DarkGlassColors/tree/main#How to install">How to install</a>
+<h1>DarkGlassColors-All-Colors</h1>
+<img src="https://github.com/Freejons63/DarkGlassColors/blob/main/Pictures/DarkGlassColors-All-Colors.png" width="70%" height="70%">
+
+## How to install
 </div>
 
-1. Download the theme from **Releases** (or as a ZIP).
+1. Download the theme from **[here](https://github.com/Freejons63/DarkGlassColors/releases/tag/v1.0.1)** (or as a ZIP).
 2. Extract the folder into your TeamSpeak extensions directory:
 3. Activate the theme in TeamSpeak 6 under **Settings > Appearance**.
 
